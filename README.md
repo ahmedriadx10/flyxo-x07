@@ -141,7 +141,7 @@ Results are ordered by `revenue DESC, event_id ASC` so ties in revenue show the 
 - Separate modeling of event organization (1:N) and event attendance (M:N via `bookings`)
 - Historical `total_price` snapshot preserved at booking time
 - Practical reporting using `INNER JOIN` (`JOIN`), `NOT EXISTS`, `WHERE`, `GROUP BY`, `HAVING`, `COUNT`, and `SUM`
-- All four queries tested and verified in PostgreSQL against the assignment sample dataset (5 users, 7 events, 15 bookings)
+
 
 ---
 
